@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WarungGraph — memori warung sebagai graph</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+</head>
+<body>
+<header>
+  <h1>WarungGraph</h1>
+  <p>Memori warung sebagai graph — Relate by Neo4j Hackathon · “Context, Connected”</p>
+  <label>Warung:
+    <select id="warungSelect"></select>
+  </label>
+  <span id="health"></span>
+</header>
+
+<main>
+  <section id="graphCard">
+    <h2>Graph warung</h2>
+    <div id="graph"></div>
+    <p class="hint">Klik node untuk melihat detail. Warung di tengah; pelanggan, produk, dan supplier di sekitarnya.</p>
+    <div id="nodeDetail"></div>
+  </section>
+
+  <section id="panels">
+    <div class="panel">
+      <h2>Bon jatuh tempo (7 hari)</h2>
+      <ul id="bonList"></ul>
+    </div>
+    <div class="panel">
+      <h2>Restock dulu</h2>
+      <ul id="restockList"></ul>
+    </div>
+    <div class="panel">
+      <h2>Pelanggan setia</h2>
+      <ol id="regularList"></ol>
+    </div>
+  </section>
+
+  <section id="chatCard">
+    <h2>Tanya agen warung</h2>
+    <div id="chatLog"></div>
+    <form id="chatForm">
+      <input id="chatInput" type="text" autocomplete="off"
+        placeholder="Contoh: Bu Ratna biasa beli apa?">
+      <button type="submit">Tanya</button>
+    </form>
+    <p class="hint">Coba juga: “Siapa bon-nya jatuh tempo minggu ini?” · “Restock apa dulu?” · “Siapa pelanggan paling setia?”</p>
+    <pre id="cypherBox"></pre>
+  </section>
+</main>
+
+<footer>
+  <p>Data sintetis · Store: <code>data/warunggraph.rl</code> (Relate, single file) · <a href="/openapi.json">OpenAPI</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
