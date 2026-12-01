@@ -1,0 +1,6 @@
+node_modules/
+data/warunggraph.rl
+data/warunggraph.rl-journal
+*.log
+.env
+.DS_Store
