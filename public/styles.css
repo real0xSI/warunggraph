@@ -1,0 +1,23 @@
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; padding: 0 16px 32px; line-height: 1.5; }
+header { padding: 16px 0 8px; border-bottom: 1px solid #ccc; }
+header h1 { margin: 0; }
+header p { margin: 4px 0 8px; color: #666; }
+#health { margin-left: 12px; font-size: 0.9em; color: #2f9e44; }
+main { display: grid; gap: 16px; margin-top: 16px; }
+section, .panel { border: 1px solid #ccc; border-radius: 8px; padding: 12px 16px; }
+h2 { margin: 0 0 8px; font-size: 1.1em; }
+#graph { height: 420px; border: 1px solid #ddd; border-radius: 6px; }
+.hint { color: #666; font-size: 0.9em; }
+#nodeDetail { white-space: pre-wrap; font-size: 0.9em; margin-top: 8px; }
+#panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; border: none; padding: 0; }
+#chatLog { max-height: 260px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px; }
+.msg { padding: 8px 12px; border-radius: 8px; white-space: pre-wrap; max-width: 90%; }
+.msg.user { background: #1971c2; color: #fff; align-self: flex-end; }
+.msg.agent { background: #f1f3f5; color: #111; align-self: flex-start; }
+#chatForm { display: flex; gap: 8px; }
+#chatInput { flex: 1; padding: 8px; font-size: 1em; }
+button { padding: 8px 16px; font-size: 1em; cursor: pointer; }
+#cypherBox { background: #f1f3f5; padding: 8px; border-radius: 6px; overflow-x: auto; font-size: 0.85em; white-space: pre-wrap; }
+footer { margin-top: 16px; color: #666; font-size: 0.9em; }
